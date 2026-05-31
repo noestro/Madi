@@ -1,0 +1,17 @@
+
+> temp-app@0.1.0 dev
+> next dev
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.0.2:3000
+✓ Ready in 531ms
+
+○ Compiling / ...
+ GET / 200 in 4.9s (next.js: 4.4s, application-code: 452ms)
+ GET / 200 in 191ms (next.js: 13ms, application-code: 178ms)
+ GET /dashboard 200 in 1767ms (next.js: 1594ms, application-code: 173ms)
+ GET /dashboard/orders 200 in 1658ms (next.js: 1423ms, application-code: 235ms)
+ GET /dashboard/customers 200 in 935ms (next.js: 899ms, application-code: 37ms)
+ GET /dashboard 200 in 158ms (next.js: 3ms, application-code: 155ms)
+✓ Compiled in 37ms
